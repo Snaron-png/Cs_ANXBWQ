@@ -1,0 +1,175 @@
+:root {
+    --green: #2f6b3a;
+    --green-light: #e8f1ea;
+    --text: #1f2a22;
+    --muted: #6b7a6e;
+    --border: #d4ddd6;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", system-ui, sans-serif;
+    color: var(--text);
+    background: #f7f9f7;
+}
+
+header {
+    background: var(--green);
+    color: white;
+    padding: 1.5rem 2rem;
+}
+
+header h1 {
+    margin: 0 0 0.25rem;
+    font-size: 1.8rem;
+}
+
+header p {
+    margin: 0;
+    opacity: 0.85;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 1.5rem;
+    padding: 1.5rem 2rem;
+}
+
+.toolbar {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 0.75rem;
+}
+
+#filter {
+    flex: 1;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+#count {
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+th, td {
+    padding: 0.6rem 0.75rem;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+}
+
+th {
+    background: var(--green-light);
+    cursor: pointer;
+    user-select: none;
+}
+
+th.sorted::after {
+    content: " ▾";
+}
+
+tbody tr:hover {
+    background: var(--green-light);
+    cursor: pointer;
+}
+
+tbody tr.selected {
+    background: #cfe3d3;
+}
+
+.mark {
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.difficulty {
+    letter-spacing: 2px;
+    color: var(--green);
+}
+
+.details {
+    background: white;
+    border-radius: 8px;
+    padding: 1rem 1.25rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+    align-self: start;
+    position: sticky;
+    top: 1rem;
+}
+
+.details h2 {
+    margin-top: 0;
+}
+
+.hint {
+    color: var(--muted);
+}
+
+footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+    padding: 1rem;
+}
+
+@media (max-width: 800px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+}
+.hut {
+    background: var(--green-light);
+    border-radius: 6px;
+    padding: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+#hutForm {
+    display: grid;
+    gap: 0.5rem;
+}
+
+    #hutForm input {
+        padding: 0.45rem 0.6rem;
+        border: 1px solid var(--border);
+        border-radius: 6px;
+    }
+
+button {
+    padding: 0.5rem 0.9rem;
+    border: none;
+    border-radius: 6px;
+    background: var(--green);
+    color: white;
+    cursor: pointer;
+}
+
+    button.danger {
+        background: #b23a3a;
+        margin-top: 0.5rem;
+    }
+
+.ok {
+    color: var(--green);
+}
+
+.error {
+    color: #b23a3a;
+}

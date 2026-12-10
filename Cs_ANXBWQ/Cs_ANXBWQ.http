@@ -1,0 +1,6 @@
+@Cs_ANXBWQ_HostAddress = http://localhost:5091
+
+GET {{Cs_ANXBWQ_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

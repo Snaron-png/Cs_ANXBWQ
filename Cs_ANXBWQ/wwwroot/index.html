@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Túraútvonal-kereső</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header>
+        <h1>Túraútvonal-kereső</h1>
+        <p>Jelzett turistautak és kulcsosházak Magyarország középhegységeiben</p>
+    </header>
+
+    <main>
+        <section class="list">
+            <div class="toolbar">
+                <input id="filter" type="search" placeholder="Szűrés névre vagy tájegységre…" />
+                <span id="count"></span>
+            </div>
+            <table>
+                <thead>
+                    <tr>
+                        <th data-sort="markCode">Jel</th>
+                        <th data-sort="name">Név</th>
+                        <th data-sort="regionName">Tájegység</th>
+                        <th data-sort="lengthKm">Hossz (km)</th>
+                        <th data-sort="difficulty">Nehézség</th>
+                    </tr>
+                </thead>
+                <tbody id="trails"></tbody>
+            </table>
+        </section>
+
+        <aside id="details" class="details">
+            <h2>Részletek</h2>
+            <p class="hint">Kattints egy útvonalra a táblázatban!</p>
+        </aside>
+    </main>
+    <script src="hozott.js"></script>
+</body>
+</html>
